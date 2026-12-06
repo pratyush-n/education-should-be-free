@@ -1,167 +1,140 @@
-# Free promo drafts — copy-paste ready
+# Education Should Be Free — Launch & Community Post Drafts
 
-Live links (pick one per post, don't post the same link everywhere at once):
+Live links (pick one per post, don't cross-post identical text):
 - Primary: https://pratyush-bit69.github.io/mathematica/
 - Backup: https://mathematica-pratyush.netlify.app
 - GitHub (public): https://github.com/Pratyush-bit69/mathematica
 
 > Post ONE per community, wait a day between posts, reply to every comment.
-> Don't cross-post the identical text — each draft below is tailored.
-> Disclose you made it (most subs require this). No buying upvotes.
+> Disclose you built it (most communities require OC disclosure).
 
 ---
 
-## 1. Hacker News — Show HN (best free reach for devs/students)
+## 1. Hacker News — Show HN
 
 **Title:**
 ```
-Show HN: MATHEMATICA – a free 22-chapter maths treatise as a static site (720 solved problems, live LaTeX)
+Show HN: Education Should Be Free – Zero-to-PhD Math & Physics encyclopedias + 16 3D/JS labs
 ```
 
 **Body:**
 ```
-Hey HN — I rebuilt a 280-page mathematics treatise as a fast, self-contained
-static site: https://pratyush-bit69.github.io/mathematica/
+Hey HN — I built an open-access, 100% static, offline-ready scientific library
+called Education Should Be Free: https://pratyush-bit69.github.io/mathematica/
+
+What's live today (zero paywalls, zero sign-ups, zero tracking):
+- Mathematics (36 chapters, Ch. 0 arithmetic/proof literacy → SVD, Transformers,
+  Black–Scholes, Galois theory, topology, category theory & chaos; 44 formal proofs,
+  855 worked solutions, 17 plates, 149 curated video lectures, 334p downloadable PDF)
+- Physics (63 chapters across 16 parts + Appendices A & B, from free-body diagrams
+  & circuits to Lagrangians, Maxwell, quantum tunneling, Kerr black holes, QFT &
+  AdS/CFT; 32 multi-panel figures, 136 worked examples, 407p downloadable PDF)
+- Interactive 3D WebGL Observatory (Knowledge Orrery, parametric manifolds,
+  Schwarzschild gravity well, quantum orbitals, Lorenz attractor)
+- 16 scratch-built browser laboratories (8 Math + 8 Physics: symbolic plotter,
+  Rosenbrock SGD/Momentum/Adam race, Black–Scholes Greeks, Fourier epicycles,
+  Kepler/GR orbital precession, double-slit wave optics, Minkowski spacetime,
+  quantum tunneling, electrostatics & thermodynamics)
+
+Every font, KaTeX asset, figure, and dataset is vendored — it works offline even
+from disk. Public repo: https://github.com/Pratyush-bit69/mathematica
+
+Next planned subjects: CS & AI Systems, Chemistry, Biology & Neuroscience,
+Economics, Engineering, and Philosophy/Logic. Feedback and bug reports welcome!
+```
+
+---
+
+## 2. r/Physics & r/learnphysics (OC / Resource flair)
+
+**Title:**
+```
+[OC] I built a free Zero-to-PhD Physics Compendium website — 63 chapters, 32 figures, 8 interactive Physics Labs & a 407-page offline PDF
+```
+
+**Body:**
+```
+Hi everyone — I put together a completely free, open-access Physics Compendium
+as part of my "Education Should Be Free" library (OC):
+
+https://pratyush-bit69.github.io/mathematica/physics.html
 
 What's inside:
-- 22 chapters, 89 sections, 21 formal proofs, 115 worked examples
-- 720 worked solutions (115 examples + 605 graded problems), all typeset
-  with live KaTeX math, fully searchable
-- An interactive Math Lab (plotter, Riemann sums, gradient descent,
-  Black-Scholes, Monte Carlo/CLT, linear algebra) — all plain JS, no libs
-- Searchable glossary + formula sheet
+- 63 chapters across 16 parts + Appendices A & B (from dimensional analysis,
+  free-body diagrams, and RC circuits to Lagrangians, Maxwell's equations,
+  quantum tunneling, Kerr black holes, QFT, Standard Model & AdS/CFT)
+- 32 high-res multi-panel figures, 21 Fundamental Law callouts, Intuition First
+  openers, Common Pitfall alerts, 136 worked examples & 144 Appendix A solutions
+- 8 live browser simulators (Projectile & Drag, Kepler & GR Precession, RLC
+  Resonance, spectral Double-Slit Optics, Electrostatics, Minkowski Spacetime,
+  Quantum Tunneling & Thermodynamics)
+- Full 407-page offline PDF download + CODATA Reference Atlas & 40 Landmark Experiments
 
-No build step, no server — just HTML/CSS/JS. Source is public on GitHub:
-https://github.com/Pratyush-bit69/mathematica
-
-Built it because I wanted one free place that goes from set theory to
-Itô calculus to Transformers/quant without paywalls. Feedback welcome —
-especially on any rendering/math errors you spot.
-
-(Backup mirror: https://mathematica-pratyush.netlify.app)
+Also paired with a 36-chapter Mathematics encyclopedia on the same portal.
+100% free, no login, works offline. Source: https://github.com/Pratyush-bit69/mathematica
 ```
-
-Post Tue–Thu morning US time. Reply to the first comments quickly.
 
 ---
 
-## 2. r/learnmath (use "Resource" flair, disclose OC)
+## 3. r/learnmath & r/mathematics (OC / Resource flair)
 
 **Title:**
 ```
-I built a free maths textbook website — 22 chapters, 720 solved problems, no paywall [OC]
+[OC] Education Should Be Free — 36-chapter Zero-to-PhD Math Encyclopedia + 8 interactive labs, 855 worked solutions & 334p PDF (plus Physics)
 ```
 
 **Body:**
 ```
-Hi all — I made a free, self-contained maths site and wanted to share it
-in case it helps anyone here (I built it myself, so flairing OC):
+Hi all — I've expanded my open-access site into "Education Should Be Free",
+starting with complete Mathematics and Physics encyclopedias (OC):
 
 https://pratyush-bit69.github.io/mathematica/
 
-It covers the full arc in one place: algebra → calculus → trig →
-vectors/probability → AI/ML & quant, with 115 worked examples, 21 proofs
-and 720 solved problems, live-rendered maths, a searchable glossary, and
-a little interactive lab (plotting, Riemann sums, gradient descent,
-option pricing).
+Mathematics section (36 chapters, Ch. 0 Foundations → Ch. 35 Gödel & Chaos):
+- Zero prerequisites: starts at arithmetic, fractions, and proof literacy
+- Climbs through linear algebra, calculus, SVD, Transformers, stochastic finance,
+  Galois theory, algebraic topology, category theory & deterministic chaos
+- 44 formal theorem–proof blocks, 855 worked solutions, 17 visual plates,
+  149 curated video links, 8 live JS Math Labs, and a 334-page offline PDF
 
-Everything's free, no sign-up, works offline. If you spot a wrong answer
-or a typo, tell me and I'll fix it. Happy to add topics people request.
-
-Backup: https://mathematica-pratyush.netlify.app · Source: https://github.com/Pratyush-bit69/mathematica
+Also includes a 63-chapter Physics Compendium + 8 Physics Labs on the same site.
+Zero ads, zero paywalls, open source: https://github.com/Pratyush-bit69/mathematica
 ```
 
 ---
 
-## 3. r/mathematics (use "Discussion"/"Resource", disclose)
+## 4. r/opensource / r/InternetIsBeautiful
 
 **Title:**
 ```
-[OC] A 22-chapter mathematical treatise as a website — 21 proofs, live LaTeX, fully searchable
+Education Should Be Free — Zero-to-PhD Math & Physics encyclopedias, 3D WebGL observatory, 16 live labs & 741p offline PDFs (100% static) [OC]
 ```
 
 **Body:**
 ```
-I turned a 280-page, four-volume mathematics treatise into a static
-website: https://pratyush-bit69.github.io/mathematica/
-
-22 chapters / 89 sections, from axiomatic set theory through spectral
-theory, stochastic calculus, deep learning and quantitative finance.
-720 worked solutions, 21 formal theorem–proof blocks, searchable
-glossary, and an interactive lab — all plain HTML/CSS/JS with KaTeX.
-
-Free to read, no account. Source (public): https://github.com/Pratyush-bit69/mathematica
-
-Would love critical feedback on proof clarity or missing topics.
-```
-
----
-
-## 4. r/QuantFinance + r/learnpython (pick ONE, not both same day)
-
-**Title (r/QuantFinance):**
-```
-Built a free quant maths site — Itô calculus, Black-Scholes, Heston, Kelly, execution — 720 solved problems
-```
-
-**Body:**
-```
-Self-promo disclosure: I built this.
-
+OC — I built a zero-dependency, 100% offline-capable scientific learning portal:
 https://pratyush-bit69.github.io/mathematica/
 
-The back half is quant-focused: Itô/SDE, Black-Scholes & Black-76,
-Heston/SABR, yield curves, Kelly sizing, Almgren-Chriss execution,
-VaR/CVaR, portfolio maths — each with worked numeric examples
-(e.g. put-call parity, delta/gamma, reflection principle).
-
-Free, searchable, with an interactive Black-Scholes lab. Source public
-on GitHub if you want to audit the maths.
-
-Backup: https://mathematica-pratyush.netlify.app
+- 99 full chapters (36 Math + 63 Physics), live KaTeX math everywhere
+- Interactive 3D WebGL Knowledge Observatory & parametric geometry
+- 16 scratch-built browser simulators (Math Lab + Physics Lab)
+- 741 pages of free downloadable PDF encyclopedias (334p Math + 407p Physics)
+- Open source on GitHub: https://github.com/Pratyush-bit69/mathematica
 ```
 
 ---
 
-## 5. r/opensource / r/InternetIsBeautiful (one post)
-
-**Title:**
-```
-A complete maths textbook as a zero-dependency static site — live LaTeX, search, interactive lab [OC]
-```
-
-**Body:**
-```
-OC — I rebuilt a 280-page maths treatise as a website with no build
-step and no JS libraries (KaTeX is the only vendored asset):
-https://pratyush-bit69.github.io/mathematica/
-
-22 chapters, 720 solved problems, Math Lab instruments, glossary.
-Public source: https://github.com/Pratyush-bit69/mathematica
-```
-
----
-
-## 6. X / Twitter, LinkedIn, WhatsApp statuses (short)
+## 5. X / Twitter & LinkedIn
 
 ```
-📚 I put my entire maths treatise online — FREE.
+Education Should Be Free.
 
-22 chapters · 720 solved problems · live LaTeX · interactive Math Lab
-No paywall, no sign-up.
+I built a 100% free, open-access Zero-to-PhD scientific observatory:
+• 36-chapter Mathematics Encyclopedia + 334p PDF
+• 63-chapter Physics Compendium + 407p PDF
+• Interactive 3D WebGL geometry & 16 live browser labs
+• 49 scientific plates · 1,150+ worked solutions · zero paywalls
 
-👉 https://pratyush-bit69.github.io/mathematica/
-💻 Source (public): https://github.com/Pratyush-bit69/mathematica
-
-Retweets appreciated 🙏 #mathematics #math #LearnMath #quant
+Explore live → https://pratyush-bit69.github.io/mathematica/
+Open source → https://github.com/Pratyush-bit69/mathematica
 ```
-
----
-
-## Posting checklist
-- [ ] Post HN Show HN first (Tue–Thu)
-- [ ] r/learnmath next day, r/mathematics day after
-- [ ] r/QuantFinance OR r/learnpython (not both same day)
-- [ ] One X/LinkedIn post with screenshot/GIF of the reader + lab
-- [ ] Reply to every comment within 2h; fix any reported errors same day
-- [ ] Don't repost if removed — ask mods politely, wait 48h

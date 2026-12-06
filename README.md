@@ -2,23 +2,23 @@
 
 <br />
 
-<h1>&Sigma;&nbsp;&nbsp;M A T H E M A T I C A</h1>
+<h1>&infin;&nbsp;&nbsp;E D U C A T I O N &nbsp; S H O U L D &nbsp; B E &nbsp; F R E E</h1>
 
 <p>
-  <em>The Complete Five-Volume Mathematical Treatise — Interactive Monograph, 8-Instrument Lab &amp; Stage 1–8 Video Curriculum</em>
+  <em>The Open Zero-to-PhD Scientific Observatory — Complete Mathematics &amp; Physics Encyclopedias, Live 3D WebGL Geometry, 16 Browser Laboratories &amp; 741 Pages of Free Offline PDFs</em>
 </p>
 
 <p>
-  <strong>From axiomatic set theory, number theory &amp; real calculus to complex &amp; functional analysis, Lie groups, Transformers, and quantitative finance.</strong>
+  <strong>Rigorous, proof-driven monographs built from absolute zero prerequisites to graduate research frontiers. Zero tuition. Zero paywalls. Zero ads. Open to anyone on Earth.</strong>
 </p>
 
 <p>
-  <a href="https://pratyush-bit69.github.io/mathematica/"><img src="https://img.shields.io/badge/Live_Site-Read_Now-14161c?style=for-the-badge" alt="Live Site" /></a>
-  <a href="assets/pdf/MATHEMATICA_Complete_Treatise.pdf"><img src="https://img.shields.io/badge/Download_PDF_Book-Complete_Edition-b33224?style=for-the-badge" alt="Download Complete PDF Book" /></a>
-  <img src="https://img.shields.io/badge/Volumes_I%E2%80%93V-31_Chapters-1b4d7e?style=for-the-badge" alt="5 Volumes 31 Chapters" />
-  <img src="https://img.shields.io/badge/KaTeX_Parsed-11%2C689%2F11%2C689_(100%25)-1d6b59?style=for-the-badge" alt="KaTeX 100%" />
-  <img src="https://img.shields.io/badge/Runtime-100%25_Offline_Static-5d6473?style=for-the-badge" alt="Offline Static" />
-  <a href="https://www.buymeachai.in/pratyush"><img src="https://img.shields.io/badge/Support-Buy_Pratyush_a_Chai-8f6315?style=for-the-badge" alt="Buy Pratyush a Chai" /></a>
+  <a href="https://pratyush-bit69.github.io/mathematica/"><img src="https://img.shields.io/badge/Live_Observatory-Explore_Now-0b0e14?style=for-the-badge" alt="Live Observatory" /></a>
+  <a href="assets/pdf/TheUnabridgedEncyclopediaofMathematics.pdf"><img src="https://img.shields.io/badge/Math_PDF-334_Pages-c83226?style=for-the-badge" alt="Download Mathematics PDF (334p)" /></a>
+  <a href="assets/pdf/TheCompleteCompendiumofPhysicsZerotoHero.pdf"><img src="https://img.shields.io/badge/Physics_PDF-407_Pages-1d4ed8?style=for-the-badge" alt="Download Physics PDF (407p)" /></a>
+  <img src="https://img.shields.io/badge/Live_Encyclopedias-99_Chapters-059669?style=for-the-badge" alt="99 Full Chapters" />
+  <img src="https://img.shields.io/badge/Interactive_Labs-16_Instruments-6d28d9?style=for-the-badge" alt="16 Live Labs" />
+  <a href="https://www.buymeachai.in/pratyush"><img src="https://img.shields.io/badge/Support-Buy_Pratyush_a_Chai-b45309?style=for-the-badge" alt="Buy Pratyush a Chai" /></a>
 </p>
 
 <br />
@@ -27,13 +27,13 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/img/readme/hero-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="assets/img/readme/hero-light.png" />
-    <img src="assets/img/readme/hero-light.png" alt="MATHEMATICA — Archival Folio & Obsidian Atelier Frontispiece with Live Specimen Plate" width="100%" />
+    <img src="assets/img/readme/hero-light.png" alt="Education Should Be Free — Interactive 3D Knowledge Observatory Portal" width="100%" />
   </picture>
 </a>
 
 <br />
 
-<sub><em>Adaptive preview: renders in <strong>Archival Folio</strong> (warm cotton-rag vellum) on light GitHub and <strong>Obsidian Atelier</strong> (warm charcoal) on dark GitHub.</em></sub>
+<sub><em>Adaptive preview: automatically switches between <strong>Swiss Observatory</strong> (light GitHub) and <strong>Deep Space Obsidian</strong> (dark GitHub) with the live 3D WebGL Knowledge Orrery.</em></sub>
 
 </div>
 
@@ -41,13 +41,23 @@
 
 ---
 
-## At a Glance
+## Why This Exists
 
-| Volumes | Chapters | Sections | Formal Proofs | Visual Plates | Worked Solutions | Curated Videos | KaTeX Fidelity |
+World-class scientific education is still locked behind $200 textbooks, paywalled courses, and fragmented lecture notes that skip the intuition behind the equations. **Education Should Be Free** is an independent, open-access scientific library engineered to put a complete **Zero-to-PhD** university education into a single fast, offline-ready web observatory — combining:
+
+- **Proof-driven encyclopedic depth** starting from literal arithmetic, fractions, and dimensional analysis (`Ch. 0` / `Ch. 1`) all the way to **Transformers, Black–Scholes, Algebraic Topology, Category Theory, Kerr Black Holes, Quantum Field Theory, and AdS/CFT**.
+- **Interactive 3D WebGL geometry & 16 scratch-built browser laboratories** so you don't just read equations — you drag manifolds, boost Lorentz light cones, race Adam vs. SGD, and sweep quantum tunneling barriers in real time.
+- **100% free, standalone offline PDF books** (`741` total pages) compiled directly alongside the live KaTeX web readers.
+
+---
+
+## Platform at a Glance
+
+| Live Subjects | Full Chapters | Scientific Plates | Interactive Labs | Worked Solutions | Curated Videos | Offline PDF Books | Cost Forever |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **5** | **31 (0–30)** | **126** | **30** | **16** | **819** | **149** | **100.00%** |
+| **2** *(+6 Planned)* | **99** *(36 Math · 63 Physics)* | **49** *(17 Math · 32 Physics)* | **16** *(8 Math · 8 Physics)* | **1,150+** | **149** | **741p** *(334p + 407p)* | **$0** |
 
-Every concept is built from **zero prerequisites** (`Chapter 0` foundations through PhD-level topics) with **Plain-English Intuition**, **Inline Concrete Numerical Walkthroughs**, and **Common-Pitfall Warnings** inside all 71 theory sections. Every formula is **live, selectable, copy-pasteable KaTeX**, and the entire 5-volume treatise is compiled into a standalone [**Downloadable PDF Book (`assets/pdf/MATHEMATICA_Complete_Treatise.pdf`)**](assets/pdf/MATHEMATICA_Complete_Treatise.pdf).
+Every single mathematical and physical formula is rendered with **100% verified, live, selectable KaTeX** — completely vendored so the entire platform runs **100% offline** with zero external CDNs or tracking.
 
 ---
 
@@ -56,121 +66,119 @@ Every concept is built from **zero prerequisites** (`Chapter 0` foundations thro
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>Treatise Reader · Proof-Driven Monograph</strong><br />
-      <a href="https://pratyush-bit69.github.io/mathematica/reader.html#ch14">
-        <img src="assets/img/readme/reader-preview.png" alt="Treatise Reader — Chapter 14 with Figure 5 and live KaTeX" />
+      <strong>Physica · Complete Zero-to-PhD Compendium</strong><br />
+      <a href="https://pratyush-bit69.github.io/mathematica/physics.html">
+        <img src="assets/img/readme/physics-preview.png" alt="Physica — Complete Compendium of Physics with Live Specimen Plate" />
       </a>
-      <sub>Chapter motivation boxes, Plain-English Symbol Decoders, click-to-zoom visual plates, 74 difficulty tiers, folded step-by-step solutions, chapter filters, <code>A−/A+</code> reading scale, and reading-progress tracking.</sub>
+      <sub>63 chapters across 16 parts + Appendices A &amp; B, 32 verified multi-panel plates, 21 Fundamental Law boxes, 136 worked examples, 144 Appendix A solutions, 40 landmark experiments, and the 407-page PDF Compendium.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>The Math Lab · 8 Live Instruments</strong><br />
-      <a href="https://pratyush-bit69.github.io/mathematica/lab.html">
-        <img src="assets/img/readme/lab-preview.png" alt="Math Lab — Rosenbrock Gradient Descent with Marching-Squares Contours" />
+      <strong>Proof-Driven Monograph Reader</strong><br />
+      <a href="https://pratyush-bit69.github.io/mathematica/reader.html#ch14">
+        <img src="assets/img/readme/reader-preview.png" alt="Treatise Reader — Chapter 14 with SVD Figure and Plain-English Symbol Decoder" />
       </a>
-      <sub>Built 100% from scratch in plain JavaScript: symbolic differentiation, true Simpson parabolas, Marching-Squares Rosenbrock contours (SGD vs. Momentum vs. Adam), Black–Scholes Greeks, Fourier epicycles, and Antithetic GBM Monte Carlo.</sub>
+      <sub>First-Principles Motivation opens, Plain-English Symbol Decoders, Intuition First &amp; Pitfall boxes, zoomable analytical figures, folded step-by-step solutions, chapter filters, and <code>A−/A+</code> typography controls.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>The Math Lab · 8 Live Instruments</strong><br />
+      <a href="https://pratyush-bit69.github.io/mathematica/lab.html#descent">
+        <img src="assets/img/readme/lab-preview.png" alt="The Math Lab — Gradient Descent Optimizer Race on Rosenbrock Contours" />
+      </a>
+      <sub>Built from scratch in pure JavaScript: symbolic differentiation, true Simpson parabolas, Marching-Squares Rosenbrock contours (SGD vs. Momentum vs. Adam), Black–Scholes Greeks, SVD, Fourier epicycles &amp; Antithetic GBM.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>The Physics Lab · 8 Live Simulators</strong><br />
+      <a href="https://pratyush-bit69.github.io/mathematica/physics-lab.html#orbits">
+        <img src="assets/img/readme/physics-lab-preview.png" alt="The Physics Lab — Keplerian & General Relativistic Orbit Simulator" />
+      </a>
+      <sub>Numerical browser laboratories for aerodynamic drag projectiles, Kepler &amp; Schwarzschild GR orbital precession, RLC resonance, true-spectrum double-slit optics, electrostatics, Minkowski spacetime, quantum tunneling &amp; thermodynamics.</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## Complete Five-Volume Syllabus
+## Live Subject 01 — MATHEMATICA (36 Chapters · 334p PDF)
 
-| Vol. | Title | Chapters | Focus & Core Pillars |
+> **Explore:** [`mathematics.html`](https://pratyush-bit69.github.io/mathematica/mathematics.html) · [`reader.html`](https://pratyush-bit69.github.io/mathematica/reader.html) · [`lab.html`](https://pratyush-bit69.github.io/mathematica/lab.html) · [`curriculum.html`](https://pratyush-bit69.github.io/mathematica/curriculum.html) · [`glossary.html`](https://pratyush-bit69.github.io/mathematica/glossary.html) · [**Download 334p PDF**](assets/pdf/TheUnabridgedEncyclopediaofMathematics.pdf)
+
+| Vol. | Title | Chapters | Core Pillars |
 |:---:|---|:---:|---|
-| **I** | **Foundations of Pure & Linear Algebra** | `Ch. 0–4` | Absolute Arithmetic, Exponents, Logs & Proof Literacy (Ch. 0), Axiomatic Set Theory, Complex Numbers & Wavy-Curve Inequalities, Induction & Combinatorics, Matrices & Cayley–Hamilton |
+| **I** | **Foundations of Pure & Linear Algebra** | `Ch. 0–4` | Absolute Arithmetic, Exponents, Logs & Proof Literacy (Ch. 0), Axiomatic Set Theory, Complex Numbers & Inequalities, Induction & Combinatorics, Matrices & Cayley–Hamilton |
 | **II** | **Analytic Geometry & Calculus** | `Ch. 5–7` | Lines, Circles & Conics, Limits & Differential Calculus, Riemann Integration, Areas & First-Order ODEs |
 | **III** | **Trigonometry, Vectors & Probability** | `Ch. 8–10` | Complete Trig & Inverse Trig, 3D Vector Geometry & Linear Programming, Statistics, Bayes' Theorem & Foundational Probability |
-| **IV** | **Graduate AI, Machine Learning & Quantitative Finance** | `Ch. 11–22` | Fenchel Duality & LSE, Reverse-Mode Autodiff, Fourier, SVD & Matrix Calculus, Information Theory, KKT & AdamW, Itô Calculus & Black–Scholes, Crank–Nicolson & Monte Carlo, Transformers & FlashAttention, RLHF/PPO & Almgren–Chriss, Merton Jumps, Heston & Dupire, plus the **30-Problem Grand Synthesis Final Exam** |
-| **V** | **Pure Mathematics, Discrete Structures, Geometry & Time Series** | `Ch. 23–30` | Number Theory & Cryptography (RSA/ECC), Abstract Algebra & Galois Theory, Spectral Graph Theory & Max-Flow Min-Cut, Real & Functional Analysis (Banach/Hilbert/RKHS), Complex Analysis & Residues, Topology, Manifolds & Lie Groups ($SO(3)$), PDEs & Game Theory (Minimax/GANs/Kyle), Financial Time Series (ARMA/GARCH/Kalman/S4) |
+| **IV** | **Graduate AI, ML & Quantitative Finance** | `Ch. 11–22` | Fenchel Duality, Reverse-Mode Autodiff, Fourier, SVD & Matrix Calculus, Information Theory, KKT & AdamW, Itô Calculus & Black–Scholes, Crank–Nicolson & Monte Carlo, Transformers & FlashAttention, RLHF/PPO & Almgren–Chriss, Merton Jumps, Heston & Dupire, plus the **30-Problem Grand Synthesis Exam** |
+| **V** | **Pure Math, Topology, Logic & Chaos** | `Ch. 23–35` | Number Theory & RSA/ECC, Abstract Algebra & Galois Theory, Spectral Graph Theory, Real & Functional Analysis (Banach/Hilbert/RKHS), Complex Analysis & Residues, Topology, Manifolds & Lie Groups, PDEs & Game Theory, Financial Time Series & Kalman Filtering, Mathematical Logic & Set Axioms, Calculus of Variations, Causal Inference, Category Theory & Yoneda, Computability, Gödel & Chaos |
 
-<details>
-<summary><strong>Expand full 31-chapter table of contents (Ch. 0–30)</strong></summary>
-
-<br />
-
-- **Volume I — Foundations of Pure & Linear Algebra**
-  0. Absolute Foundations: Arithmetic, Exponents, Algebra & Proof Literacy
-  1. Sets, Relations & Functions
-  2. Complex Numbers, Quadratics & Inequalities
-  3. Induction, Combinatorics, Binomial Theorem & Series
-  4. Matrices & Determinants
-- **Volume II — Analytic Geometry & Calculus**
-  5. 2D Coordinate Geometry: Lines, Circles & Conics
-  6. Differential Calculus & Applications of Derivatives
-  7. Integral Calculus, Areas & Differential Equations
-- **Volume III — Trigonometry, Vectors & Probability**
-  8. Complete Trigonometry & Inverse Trig *(+ Figure 1)*
-  9. Vectors, 3D Geometry & Linear Programming
-  10. Descriptive Statistics & Foundational Probability
-- **Volume IV — Graduate AI, Machine Learning & Quantitative Finance**
-  11. Algebraic Foundations, Convexity & Complex Numbers *(+ Figure 2)*
-  12. Single-Variable, Multivariable & Vector Calculus *(+ Figure 3)*
-  13. Trigonometry From Zero to Complete Mastery *(+ Figure 4)*
-  14. Linear Algebra, Spectral Theory, SVD & Matrix Calculus *(+ Figure 5)*
-  15. Probability, Statistics, Markov Chains & Information Theory *(+ Figure 6)*
-  16. Convex Optimization, Learning Theory & Portfolio Math *(+ Figure 7)*
-  17. Stochastic Calculus, Brownian Motion & Black–Scholes–Merton *(+ Figure 8)*
-  18. Numerical Analysis, PDE Grids & Monte Carlo *(+ Figure 9)*
-  19. Deep Learning & Transformer Mathematical Architecture *(+ Figure 10)*
-  20. Reinforcement Learning, Stochastic Control & Execution *(+ Figure 11)*
-  21. Advanced PhD Quant Finance: Jumps, Heston & Yield Curves *(+ Figure 12)*
-  22. The Grand Synthesis & 30-Problem Graded Final Examination *(+ Master Rosetta Stone)*
-- **Volume V — Pure Mathematics, Discrete Structures, Geometry & Time Series**
-  23. Number Theory, Modular Arithmetic & Cryptography
-  24. Abstract Algebra: Groups, Rings, Fields & Galois Theory
-  25. Graph Theory, Network Flows & Discrete Structures *(+ Figure 13)*
-  26. Real Analysis, Metric Spaces & Functional Analysis
-  27. Complex Analysis, Contour Integration & Conformal Mapping *(+ Figure 14)*
-  28. Topology, Differential Geometry & Lie Groups *(+ Figure 15)*
-  29. Partial Differential Equations & Game Theory
-  30. Financial Time Series, State-Space Models & Kalman Filtering *(+ Figure 16)*
-
-</details>
+- **44 Formal Theorem–Proof Blocks**, **855 Worked Solutions**, **17 High-Resolution Visual Plates**, **134 Glossary Entries**, **70 Copyable LaTeX Formulas**, and **Part II: Stage 1–8 Video Curriculum (149 curated YouTube lectures)**.
 
 ---
 
-## Sixteen Full-Resolution Visual Plates
+## Live Subject 02 — PHYSICA (63 Chapters · 407p PDF)
 
-All 12 original multi-panel figures from the source treatise plus 4 matching Volume V plates are embedded inline and inspectable via a full-screen lightbox:
+> **Explore:** [`physics.html`](https://pratyush-bit69.github.io/mathematica/physics.html) · [`physics-reader.html`](https://pratyush-bit69.github.io/mathematica/physics-reader.html) · [`physics-lab.html`](https://pratyush-bit69.github.io/mathematica/physics-lab.html) · [`physics-glossary.html`](https://pratyush-bit69.github.io/mathematica/physics-glossary.html) · [**Download 407p PDF**](assets/pdf/TheCompleteCompendiumofPhysicsZerotoHero.pdf)
 
-<p align="center">
-  <img src="assets/img/figures/fig-05-ch14.png" alt="Figure 5 — SVD Unit-Circle Stretching, LoRA Rank Decay & PSD Correlation Matrix" width="96%" />
-  <br />
-  <sub><em>Figure 5 (Ch. 14): SVD unit-circle deformation, singular-value LoRA rank cutoff, and PSD asset correlation matrix.</em></sub>
-</p>
+| Track | Parts | Chapters | Core Pillars |
+|---|:---:|:---:|---|
+| **Classical & Continuum** | `Parts I–IV` | `Ch. 1–16` | Mathematical Architecture, Kinematics, Newtonian & Rotational Dynamics, Gravitation, Circuits, Geometric & Wave Optics, Lagrangian & Hamiltonian Mechanics, Chaos & Fluids, Thermodynamics, Statistical Mechanics, Electrostatics, Magnetostatics & Maxwell's Electrodynamics |
+| **Modern & Quantum** | `Parts V–VIII` | `Ch. 17–28` | Special Relativity & Minkowski Spacetime, Quantum Foundations, Atomic Orbitals, Spin & Angular Momentum, Perturbation Theory, Quantum Information & Bell Inequalities, General Relativity, Schwarzschild & Kerr Black Holes, Cosmology, Condensed Matter, Superconductivity & Plasma Physics |
+| **Frontiers & Mastery** | `Parts IX–XVI` | `Ch. 29–63 + App. A–B` | Quantum Field Theory, QED & QCD, Standard Model & Higgs Mechanism, String Theory & AdS/CFT, Computational Physics, Master Formula Reference, 40 Landmark Experiments (1589–2019), Exam Volumes I–IV, Complete Appendix A Worked Solutions & CODATA Physical Constants |
 
-<p align="center">
-  <img src="assets/img/figures/fig-16-ch30.png" alt="Figure 16 — GARCH(1,1) Volatility Clustering, ACF Decay & Recursive Kalman Filtering" width="96%" />
-  <br />
-  <sub><em>Figure 16 (Ch. 30): GARCH(1,1) volatility clustering, stationary vs. unit-root ACF decay, and recursive 1D Kalman state filtering.</em></sub>
-</p>
+- **32 Verified Multi-Panel Scientific Figures**, **21 Fundamental Law Boxes**, **136 Worked Examples**, **144 Appendix A Worked Solutions**, **40 Landmark Experiments**, and an interactive **Reference Atlas & Mastery Roadmap**.
 
 ---
 
-## Companion Pages
+## 16 Live Interactive Browser Laboratories
 
-| Page | Description |
-|---|---|
-| [`index.html`](index.html) | Editorial frontispiece with live **4-specimen interactive canvas** (Fourier Epicycles, Complex Roots of Unity, Spectral SVD, Stochastic GBM), Download PDF Book button, 5-volume folio grid, 16-plate visual gallery, and 31-chapter ledger. |
-| [`reader.html`](reader.html) | Full 31-chapter treatise reader (`Ch. 0–30`) with Plain-English Intuition, Inline Numerical Walkthroughs, Pitfall warnings, Symbol Decoders, inline zoomable figures, 75+ difficulty tiers, folded solutions/proofs, chapter filters, `A−/A+` typography scaling, and paired video links. |
-| [`assets/pdf/MATHEMATICA_Complete_Treatise.pdf`](assets/pdf/MATHEMATICA_Complete_Treatise.pdf) | **Complete A4 Downloadable PDF Book** — cover, full TOC, all 5 Volumes (Ch. 0–30), all 16 visual plates, all 819 worked solutions & proofs expanded, plus Appendix A Formula Sheet & Appendix B Glossary. |
-| [`lab.html`](lab.html) | **The Math Lab** — 8 interactive instruments written from scratch in pure JavaScript (zero external plotting libraries). |
-| [`curriculum.html`](curriculum.html) | **Part II: Stage 1–8 Video Curriculum** — 7 progressive stages, 50 granular subtopics, **149 exact YouTube lecture & practice links**, persistent mastery checkboxes, chapter cross-links, and the **Stage 8 Cross-Domain Synthesis** (AI/ML vs. Quant Finance). |
-| [`glossary.html`](glossary.html) | KaTeX-typeset dictionary of **112 concepts**, a **58-identity copyable LaTeX formula sheet**, and the direct-jump **30-theorem proof index**. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Math Lab (8 Instruments)</h4>
+      <ol>
+        <li><strong>Function Plotter</strong> — Symbolic parser &amp; derivative, draggable tangent &amp; signed area</li>
+        <li><strong>Riemann &amp; Quadrature</strong> — Left, Right, Midpoint, Trapezoid &amp; true parabolic Simpson arcs</li>
+        <li><strong>Gradient Descent Race</strong> — Marching-Squares contours comparing SGD, Momentum &amp; Adam</li>
+        <li><strong>Black–Scholes &amp; Greeks</strong> — Live Call/Put pricing, Δ/Γ/Vega/Θ &amp; put–call parity</li>
+        <li><strong>Probability &amp; CLT</strong> — 5 distributions (incl. Cauchy breakdown) vs. exact PDF</li>
+        <li><strong>2×2 Linear Algebra &amp; SVD</strong> — Live unit-circle deformation into singular axes</li>
+        <li><strong>Fourier Epicycles</strong> — Rotating phasor synthesis, Gibbs overshoot &amp; Parseval spectrum</li>
+        <li><strong>Stochastic GBM Monte Carlo</strong> — Antithetic variate fan benchmarked against Black–Scholes</li>
+      </ol>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Physics Lab (8 Instruments)</h4>
+      <ol>
+        <li><strong>Projectile &amp; Drag</strong> — Vacuum parabolas vs. quadratic aerodynamic resistance &amp; energy loss</li>
+        <li><strong>Kepler &amp; GR Orbits</strong> — Conic trajectories, effective potential V<sub>eff</sub>(r) &amp; Schwarzschild precession</li>
+        <li><strong>RLC &amp; Driven Oscillator</strong> — Underdamped/critical/overdamped transients &amp; resonance curves</li>
+        <li><strong>Double-Slit Wave Optics</strong> — True spectral wavelengths (380–750 nm) across multi-slit screens</li>
+        <li><strong>Electrostatic Fields</strong> — Interactive point charges, equipotentials &amp; electric field streamlines</li>
+        <li><strong>Minkowski Spacetime</strong> — Lorentz frame boosts, light cones &amp; invariant hyperbolas</li>
+        <li><strong>Quantum Mechanics Explorer</strong> — Harmonic eigenstates, barrier tunneling T(E/V<sub>0</sub>) &amp; orbitals</li>
+        <li><strong>Thermodynamics &amp; Stat Mech</strong> — Maxwell–Boltzmann speeds, Carnot cycles &amp; PV isotherms</li>
+      </ol>
+    </td>
+  </tr>
+</table>
 
-### The 8 Math Lab Instruments
+---
 
-| # | Instrument | Capabilities |
-|---:|---|---|
-| 1 | **Function Plotter** | Recursive-descent parser + symbolic differentiator (`assets/js/expr.js`), live $f(x)$, $f'(x)$, draggable tangency point $x_0$, signed area, and Simpson integral. |
-| 2 | **Riemann & Quadrature** | Left, Right, Midpoint, true geometric Trapezoid polygons, and true parabolic Simpson arcs with live error tracking. |
-| 3 | **Gradient Descent** | Marching-Squares contour lines on Anisotropic Bowl, Saddle, and Rosenbrock valley comparing **SGD**, **Momentum**, and **Adam** with click-to-place starts. |
-| 4 | **Black–Scholes** | European Call/Put pricing, expiry payoff, live $\Delta, \Gamma, \mathcal{V}, \Theta$ Greeks, and live put–call parity verification. |
-| 5 | **Probability & CLT** | Live sampler for 5 distributions (including Cauchy where CLT breaks!), histogram vs. exact PDF, and sample-mean convergence inset. |
-| 6 | **Linear Algebra & SVD** | Live $2\times 2$ matrix action on the lattice and unit circle showing exact SVD principal axes ($\sigma_1 u_1, \sigma_2 u_2$), eigenvalues, $\det$, $\operatorname{tr}$, and condition number $\kappa$. |
-| 7 | **Fourier Harmonics** | Animated epicycle synthesis of Square, Sawtooth, and Triangle waves with harmonic amplitude spectrum $|c_k|$, Gibbs' $8.95\%$ overshoot, and Parseval $L^2$ energy capture. |
-| 8 | **Stochastic GBM** | Multi-path Geometric Brownian Motion fan + terminal lognormal histogram with **Antithetic Variates** $(Z, -Z)$ Monte Carlo pricing benchmarked live against exact Black–Scholes. |
+## Expanding Open University Roadmap
+
+Education Should Be Free is growing into a complete multi-disciplinary free university. Every future discipline will launch with a full Zero-to-PhD monograph, 3D interactive visuals, browser labs, and an offline PDF:
+
+| # | Subject | Planned Scope | Status |
+|:---:|---|---|:---:|
+| **01** | **Mathematics (MATHEMATICA)** | 36 Chapters · 5 Volumes · 8 Math Labs · 334p PDF | **Live** |
+| **02** | **Physics (PHYSICA)** | 63 Chapters · 16 Parts · 8 Physics Labs · 407p PDF | **Live** |
+| **03** | **Computer Science & AI Systems** | Algorithms, compilers, OS, distributed consensus, deep learning & CUDA | In Preparation |
+| **04** | **Chemistry & Molecular Science** | Quantum orbitals, thermodynamics, organic synthesis & spectroscopy | In Preparation |
+| **05** | **Biology & Neuroscience** | Molecular genetics, biochemistry, cellular signaling & Hodgkin–Huxley dynamics | In Preparation |
+| **06** | **Economics & Quantitative Systems** | Game theory, macro dynamics, econometrics & market microstructure | In Preparation |
+| **07** | **Electrical & Aerospace Engineering** | Control systems, DSP, RF electromagnetics, orbital mechanics & propulsion | In Preparation |
+| **08** | **Philosophy, Logic & Scientific Method** | Formal modal logic, epistemology, philosophy of physics & history of ideas | In Preparation |
 
 ---
 
@@ -178,99 +186,71 @@ All 12 original multi-panel figures from the source treatise plus 4 matching Vol
 
 | Key | Action |
 |:---:|---|
-| `/` or `⌘K` / `Ctrl+K` | Open instant global search (all 30 chapters, 808 solutions, 29 proofs, 16 plates & 149 videos) |
+| `/` or `⌘K` / `Ctrl+K` | Open cross-subject instant search (99 chapters, 16 labs, glossary, proofs & videos) |
 | `↑` `↓` `↵` | Navigate and jump directly to any search match |
 | `Esc` | Close search modal, figure lightbox, or mobile drawer |
-| `J` / `K` | Next / previous chapter in the Reader |
+| `J` / `K` | Next / previous chapter inside either Reader |
 | `M` | Mark current chapter read |
 
 ---
 
-## Running Locally & Rebuilding
+## Running Locally & Verification
 
-Because every font (`Newsreader`, `Inter`, `JetBrains Mono`), `KaTeX 0.16.11`, figure, and dataset is vendored locally, the entire site works **100% offline** — even directly via `file://`.
+Every font (`Newsreader`, `Inter`, `JetBrains Mono`), `KaTeX 0.16.11`, `Three.js`, scientific plate, and dataset is vendored locally — zero external build step or internet connection required.
 
 ```bash
-# Serve locally (no-cache dev server bundled)
+# Serve locally with the bundled no-cache dev server
 python3 build/serve.py            # → http://127.0.0.1:8080/
 
-# Or open directly from disk with zero server
+# Or open directly from disk
 open index.html
 ```
 
-### Build & Verification Pipeline
+### Build & E2E Test Pipeline
 
 ```bash
-# 1. Regenerate Volume V high-DPI figures (Figures 13–16)
-python3 build/make_vol5_figures.py
+# Validate every Mathematics & Physics LaTeX span with KaTeX
+node build/validate_tex.js
+node build/validate_physics_tex.js
 
-# 2. Rebuild the full 5-volume treatise (PDF geometry → LaTeX + enhancements + Volume V)
-python3 build/build.py            # → assets/data/treatise.js
-
-# 3. Rebuild Part II Video Curriculum (50 subtopics · 149 YouTube watch links)
-python3 build/build_curriculum.py # → assets/data/curriculum.js
-
-# 4. Validate every single mathematical expression with KaTeX
-node build/validate_tex.js        # → 11,689 / 11,689 parsed cleanly (100.00%)
-
-# 5. Compile the complete downloadable A4 PDF book
-python3 build/build_pdf.py        # → assets/pdf/MATHEMATICA_Complete_Treatise.pdf
-
-# 6. Run the full Playwright E2E suite (desktop, dark/light, mobile 390px, print)
-python3 build/e2e.py              # → all checks passed, 0 console errors
+# Run the full Playwright E2E suite across all 10 pages (desktop, dark/light, 390px mobile, print)
+python3 build/e2e.py
 ```
 
 <details>
-<summary><strong>Repository structure</strong></summary>
+<summary><strong>Repository structure (10 pages · 100% static)</strong></summary>
 
 ```text
 .
-├── index.html                  # Frontispiece, live 4-specimen plate, 5-volume folio & 30-ch ledger
-├── reader.html                 # 30-chapter treatise reader
-├── lab.html                    # 8-instrument interactive Math Lab
-├── curriculum.html             # Part II: Stage 1–8 Video Curriculum & Synthesis
-├── glossary.html               # 112 KaTeX concepts, 58 copyable formulas & 29-theorem index
+├── index.html                  # Education Should Be Free — 3D Knowledge Observatory Portal
+├── mathematics.html            # MATHEMATICA — 5-Volume Mathematics Encyclopedia Home
+├── reader.html                 # 36-Chapter Mathematics Treatise Reader
+├── lab.html                    # 8-Instrument Interactive Math Lab
+├── curriculum.html             # Stage 1–8 Mathematics Video Curriculum (149 links)
+├── glossary.html               # 134 Math Concepts, 70 Copyable Formulas & 44 Proofs
+├── physics.html                # PHYSICA — 16-Part Physics Compendium Home
+├── physics-reader.html         # 63-Chapter + Appendices Physics Reader
+├── physics-lab.html            # 8-Instrument Interactive Physics Lab
+├── physics-glossary.html       # Physics Reference Atlas, CODATA, Experiments & Roadmap
 ├── assets/
-│   ├── css/main.css            # Archival Folio (light) & Obsidian Atelier (dark) design system
-│   ├── data/
-│   │   ├── treatise.js         # Complete 5-volume reconstructed treatise (generated)
-│   │   ├── curriculum.js       # Stage 1–8 video syllabus & synthesis (generated)
-│   │   └── glossary.js         # 112 concepts + 58 categorized formulas
+│   ├── css/                    # main.css · atelier.css · portal.css · vanguard.css
+│   ├── data/                   # portal-index.js · treatise.js · physics-treatise.js · glossaries
 │   ├── fonts/                  # Vendored Newsreader, Inter & JetBrains Mono
-│   ├── img/
-│   │   ├── figures/            # All 16 full-resolution multi-panel figures (fig-01..fig-16)
-│   │   └── readme/             # README showcase screenshots
-│   ├── js/                     # app · hero-plate · home · reader · lab · curriculum · glossary · expr
-│   └── katex/                  # Vendored KaTeX 0.16.11
-└── build/
-    ├── build.py                # PDF → LaTeX reconstruction driver
-    ├── enhancements.py         # Openers, symbol decoders, 12 PDF figures, Vol IV proofs & fixes
-    ├── volume5.py              # Volume V (Chapters 23–30) pure math, geometry & time series
-    ├── make_vol5_figures.py    # Matplotlib generator for Figures 13–16
-    ├── build_curriculum.py     # YouTube Curriculum PDF extractor
-    ├── validate_tex.js         # KaTeX parser verifier across every formula
-    ├── e2e.py                  # 111-check Playwright end-to-end test suite
-    └── serve.py                # Local static preview server
+│   ├── img/                    # 17 Math plates · 32 Physics plates · README previews
+│   ├── js/                     # Three.js 3D engines · Labs · Readers · Motion · Search
+│   ├── katex/                  # Vendored KaTeX 0.16.11
+│   └── pdf/                    # 334p Math Encyclopedia + 407p Physics Compendium PDFs
+└── build/                      # PDF extractors, TeX validators, local server & Playwright E2E
 ```
 
 </details>
 
 ---
 
-## Support
+## Support Open Knowledge
 
-<div align="center">
+Every chapter, interactive 3D simulator, laboratory instrument, and downloadable PDF book here is **100% free forever** with zero paywalls, accounts, or ads. If this project helped you learn, you can support the mission and the next free subject with a cup of chai:
 
-If **MATHEMATICA** has helped you study, prepare for quant/ML interviews, or build deeper intuition from first principles, you can support its upkeep with a cup of chai:
-
-<br />
-
-<a href="https://www.buymeachai.in/pratyush">
-  <img src="https://img.shields.io/badge/Buy_Pratyush_a_Chai-Support_MATHEMATICA-8f6315?style=for-the-badge" alt="Buy Pratyush a Chai" />
-</a>
-
-<br /><br />
-
-<sub><em>MATHEMATICA · Built for deep, self-contained mathematical mastery.</em></sub>
-
-</div>
+<p align="center">
+  <a href="https://www.buymeachai.in/pratyush"><img src="https://img.shields.io/badge/Buy_Pratyush_a_Chai-Support_Free_Education-b45309?style=for-the-badge" alt="Buy Pratyush a Chai" /></a>
+</p>
