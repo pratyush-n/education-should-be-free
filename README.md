@@ -13,7 +13,7 @@
 </p>
 
 <p>
-  <a href="https://pratyush-bit69.github.io/education-should-be-free/"><img src="https://img.shields.io/badge/Live_Observatory-Explore_Now-0b0e14?style=for-the-badge" alt="Live Observatory" /></a>
+  <a href="https://pratyush-n.github.io/education-should-be-free/"><img src="https://img.shields.io/badge/Live_Observatory-Explore_Now-0b0e14?style=for-the-badge" alt="Live Observatory" /></a>
   <a href="assets/pdf/TheUnabridgedEncyclopediaofMathematics.pdf"><img src="https://img.shields.io/badge/Math_PDF-334_Pages-c83226?style=for-the-badge" alt="Download Mathematics PDF (334p)" /></a>
   <a href="assets/pdf/TheCompleteCompendiumofPhysicsZerotoHero.pdf"><img src="https://img.shields.io/badge/Physics_PDF-407_Pages-1d4ed8?style=for-the-badge" alt="Download Physics PDF (407p)" /></a>
   <img src="https://img.shields.io/badge/Live_Encyclopedias-99_Chapters-059669?style=for-the-badge" alt="99 Full Chapters" />
@@ -23,7 +23,7 @@
 
 <br />
 
-<a href="https://pratyush-bit69.github.io/education-should-be-free/">
+<a href="https://pratyush-n.github.io/education-should-be-free/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/img/readme/hero-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="assets/img/readme/hero-light.png" />
@@ -67,14 +67,14 @@ Every single mathematical and physical formula is rendered with **100% verified,
   <tr>
     <td width="50%" valign="top">
       <strong>Physica · Complete Zero-to-PhD Compendium</strong><br />
-      <a href="https://pratyush-bit69.github.io/education-should-be-free/physics.html">
+      <a href="https://pratyush-n.github.io/education-should-be-free/physics.html">
         <img src="assets/img/readme/physics-preview.png" alt="Physica — Complete Compendium of Physics with Live Specimen Plate" />
       </a>
       <sub>63 chapters across 16 parts + Appendices A &amp; B, 32 verified multi-panel plates, 21 Fundamental Law boxes, 136 worked examples, 144 Appendix A solutions, 40 landmark experiments, and the 407-page PDF Compendium.</sub>
     </td>
     <td width="50%" valign="top">
       <strong>Proof-Driven Monograph Reader</strong><br />
-      <a href="https://pratyush-bit69.github.io/education-should-be-free/reader.html#ch14">
+      <a href="https://pratyush-n.github.io/education-should-be-free/reader.html#ch14">
         <img src="assets/img/readme/reader-preview.png" alt="Treatise Reader — Chapter 14 with SVD Figure and Plain-English Symbol Decoder" />
       </a>
       <sub>First-Principles Motivation opens, Plain-English Symbol Decoders, Intuition First &amp; Pitfall boxes, zoomable analytical figures, folded step-by-step solutions, chapter filters, and <code>A−/A+</code> typography controls.</sub>
@@ -83,14 +83,14 @@ Every single mathematical and physical formula is rendered with **100% verified,
   <tr>
     <td width="50%" valign="top">
       <strong>The Math Lab · 8 Live Instruments</strong><br />
-      <a href="https://pratyush-bit69.github.io/education-should-be-free/lab.html#descent">
+      <a href="https://pratyush-n.github.io/education-should-be-free/lab.html#descent">
         <img src="assets/img/readme/lab-preview.png" alt="The Math Lab — Gradient Descent Optimizer Race on Rosenbrock Contours" />
       </a>
       <sub>Built from scratch in pure JavaScript: symbolic differentiation, true Simpson parabolas, Marching-Squares Rosenbrock contours (SGD vs. Momentum vs. Adam), Black–Scholes Greeks, SVD, Fourier epicycles &amp; Antithetic GBM.</sub>
     </td>
     <td width="50%" valign="top">
       <strong>The Physics Lab · 8 Live Simulators</strong><br />
-      <a href="https://pratyush-bit69.github.io/education-should-be-free/physics-lab.html#orbits">
+      <a href="https://pratyush-n.github.io/education-should-be-free/physics-lab.html#orbits">
         <img src="assets/img/readme/physics-lab-preview.png" alt="The Physics Lab — Keplerian & General Relativistic Orbit Simulator" />
       </a>
       <sub>Numerical browser laboratories for aerodynamic drag projectiles, Kepler &amp; Schwarzschild GR orbital precession, RLC resonance, true-spectrum double-slit optics, electrostatics, Minkowski spacetime, quantum tunneling &amp; thermodynamics.</sub>
@@ -102,7 +102,7 @@ Every single mathematical and physical formula is rendered with **100% verified,
 
 ## Live Subject 01 — MATHEMATICA (36 Chapters · 334p PDF)
 
-> **Explore:** [`mathematics.html`](https://pratyush-bit69.github.io/education-should-be-free/mathematics.html) · [`reader.html`](https://pratyush-bit69.github.io/education-should-be-free/reader.html) · [`lab.html`](https://pratyush-bit69.github.io/education-should-be-free/lab.html) · [`curriculum.html`](https://pratyush-bit69.github.io/education-should-be-free/curriculum.html) · [`glossary.html`](https://pratyush-bit69.github.io/education-should-be-free/glossary.html) · [**Download 334p PDF**](assets/pdf/TheUnabridgedEncyclopediaofMathematics.pdf)
+> **Explore:** [`mathematics.html`](https://pratyush-n.github.io/education-should-be-free/mathematics.html) · [`reader.html`](https://pratyush-n.github.io/education-should-be-free/reader.html) · [`lab.html`](https://pratyush-n.github.io/education-should-be-free/lab.html) · [`curriculum.html`](https://pratyush-n.github.io/education-should-be-free/curriculum.html) · [`glossary.html`](https://pratyush-n.github.io/education-should-be-free/glossary.html) · [**Download 334p PDF**](assets/pdf/TheUnabridgedEncyclopediaofMathematics.pdf)
 
 | Vol. | Title | Chapters | Core Pillars |
 |:---:|---|:---:|---|
@@ -118,7 +118,7 @@ Every single mathematical and physical formula is rendered with **100% verified,
 
 ## Live Subject 02 — PHYSICA (63 Chapters · 407p PDF)
 
-> **Explore:** [`physics.html`](https://pratyush-bit69.github.io/education-should-be-free/physics.html) · [`physics-reader.html`](https://pratyush-bit69.github.io/education-should-be-free/physics-reader.html) · [`physics-lab.html`](https://pratyush-bit69.github.io/education-should-be-free/physics-lab.html) · [`physics-glossary.html`](https://pratyush-bit69.github.io/education-should-be-free/physics-glossary.html) · [**Download 407p PDF**](assets/pdf/TheCompleteCompendiumofPhysicsZerotoHero.pdf)
+> **Explore:** [`physics.html`](https://pratyush-n.github.io/education-should-be-free/physics.html) · [`physics-reader.html`](https://pratyush-n.github.io/education-should-be-free/physics-reader.html) · [`physics-lab.html`](https://pratyush-n.github.io/education-should-be-free/physics-lab.html) · [`physics-glossary.html`](https://pratyush-n.github.io/education-should-be-free/physics-glossary.html) · [**Download 407p PDF**](assets/pdf/TheCompleteCompendiumofPhysicsZerotoHero.pdf)
 
 | Track | Parts | Chapters | Core Pillars |
 |---|:---:|:---:|---|

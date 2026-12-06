@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pratyush-bit69.github.io/education-should-be-free/sitemap.xml
+Sitemap: https://pratyush-n.github.io/education-should-be-free/sitemap.xml

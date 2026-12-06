@@ -1,9 +1,9 @@
 # Education Should Be Free — Launch & Community Post Drafts
 
 Live links (pick one per post, don't cross-post identical text):
-- Primary: https://pratyush-bit69.github.io/education-should-be-free/
+- Primary: https://pratyush-n.github.io/education-should-be-free/
 - Backup: https://mathematica-pratyush.netlify.app
-- GitHub (public): https://github.com/Pratyush-bit69/education-should-be-free
+- GitHub (public): https://github.com/pratyush-n/education-should-be-free
 
 > Post ONE per community, wait a day between posts, reply to every comment.
 > Disclose you built it (most communities require OC disclosure).
@@ -20,7 +20,7 @@ Show HN: Education Should Be Free – Zero-to-PhD Math & Physics encyclopedias +
 **Body:**
 ```
 Hey HN — I built an open-access, 100% static, offline-ready scientific library
-called Education Should Be Free: https://pratyush-bit69.github.io/education-should-be-free/
+called Education Should Be Free: https://pratyush-n.github.io/education-should-be-free/
 
 What's live today (zero paywalls, zero sign-ups, zero tracking):
 - Mathematics (36 chapters, Ch. 0 arithmetic/proof literacy → SVD, Transformers,
@@ -37,7 +37,7 @@ What's live today (zero paywalls, zero sign-ups, zero tracking):
   quantum tunneling, electrostatics & thermodynamics)
 
 Every font, KaTeX asset, figure, and dataset is vendored — it works offline even
-from disk. Public repo: https://github.com/Pratyush-bit69/education-should-be-free
+from disk. Public repo: https://github.com/pratyush-n/education-should-be-free
 
 Next planned subjects: CS & AI Systems, Chemistry, Biology & Neuroscience,
 Economics, Engineering, and Philosophy/Logic. Feedback and bug reports welcome!
@@ -57,7 +57,7 @@ Economics, Engineering, and Philosophy/Logic. Feedback and bug reports welcome!
 Hi everyone — I put together a completely free, open-access Physics Compendium
 as part of my "Education Should Be Free" library (OC):
 
-https://pratyush-bit69.github.io/education-should-be-free/physics.html
+https://pratyush-n.github.io/education-should-be-free/physics.html
 
 What's inside:
 - 63 chapters across 16 parts + Appendices A & B (from dimensional analysis,
@@ -71,7 +71,7 @@ What's inside:
 - Full 407-page offline PDF download + CODATA Reference Atlas & 40 Landmark Experiments
 
 Also paired with a 36-chapter Mathematics encyclopedia on the same portal.
-100% free, no login, works offline. Source: https://github.com/Pratyush-bit69/education-should-be-free
+100% free, no login, works offline. Source: https://github.com/pratyush-n/education-should-be-free
 ```
 
 ---
@@ -88,7 +88,7 @@ Also paired with a 36-chapter Mathematics encyclopedia on the same portal.
 Hi all — I've expanded my open-access site into "Education Should Be Free",
 starting with complete Mathematics and Physics encyclopedias (OC):
 
-https://pratyush-bit69.github.io/education-should-be-free/
+https://pratyush-n.github.io/education-should-be-free/
 
 Mathematics section (36 chapters, Ch. 0 Foundations → Ch. 35 Gödel & Chaos):
 - Zero prerequisites: starts at arithmetic, fractions, and proof literacy
@@ -98,7 +98,7 @@ Mathematics section (36 chapters, Ch. 0 Foundations → Ch. 35 Gödel & Chaos):
   149 curated video links, 8 live JS Math Labs, and a 334-page offline PDF
 
 Also includes a 63-chapter Physics Compendium + 8 Physics Labs on the same site.
-Zero ads, zero paywalls, open source: https://github.com/Pratyush-bit69/education-should-be-free
+Zero ads, zero paywalls, open source: https://github.com/pratyush-n/education-should-be-free
 ```
 
 ---
@@ -113,13 +113,13 @@ Education Should Be Free — Zero-to-PhD Math & Physics encyclopedias, 3D WebGL 
 **Body:**
 ```
 OC — I built a zero-dependency, 100% offline-capable scientific learning portal:
-https://pratyush-bit69.github.io/education-should-be-free/
+https://pratyush-n.github.io/education-should-be-free/
 
 - 99 full chapters (36 Math + 63 Physics), live KaTeX math everywhere
 - Interactive 3D WebGL Knowledge Observatory & parametric geometry
 - 16 scratch-built browser simulators (Math Lab + Physics Lab)
 - 741 pages of free downloadable PDF encyclopedias (334p Math + 407p Physics)
-- Open source on GitHub: https://github.com/Pratyush-bit69/education-should-be-free
+- Open source on GitHub: https://github.com/pratyush-n/education-should-be-free
 ```
 
 ---
@@ -135,6 +135,6 @@ I built a 100% free, open-access Zero-to-PhD scientific observatory:
 • Interactive 3D WebGL geometry & 16 live browser labs
 • 49 scientific plates · 1,150+ worked solutions · zero paywalls
 
-Explore live → https://pratyush-bit69.github.io/education-should-be-free/
-Open source → https://github.com/Pratyush-bit69/education-should-be-free
+Explore live → https://pratyush-n.github.io/education-should-be-free/
+Open source → https://github.com/pratyush-n/education-should-be-free
 ```
