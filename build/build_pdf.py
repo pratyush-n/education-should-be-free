@@ -297,7 +297,7 @@ const coverHtml = `
       <div><b>${s.figures}</b><span>Visual Plates</span></div>
       <div><b>${solved}</b><span>Worked Solutions</span></div>
     </div>
-    <p class="cover-note">Built from zero prerequisites with Plain-English Intuition, Concrete Numerical Walkthroughs, Common-Pitfall Warnings, Symbol Decoders, and Step-by-Step Derivations throughout.<br><br>Typeset natively in Newsreader, Inter, JetBrains Mono &amp; KaTeX &middot; https://pratyush-bit69.github.io/mathematica/</p>
+    <p class="cover-note">Built from zero prerequisites with Plain-English Intuition, Concrete Numerical Walkthroughs, Common-Pitfall Warnings, Symbol Decoders, and Step-by-Step Derivations throughout.<br><br>Typeset natively in Newsreader, Inter, JetBrains Mono &amp; KaTeX &middot; https://pratyush-bit69.github.io/education-should-be-free/</p>
   </div>
 </section>`;
 
@@ -440,7 +440,7 @@ def main():
         '<div style="width:100%;font-family:Inter,sans-serif;font-size:7pt;color:#777;'
         'padding:0 15mm;display:flex;justify-content:space-between;">'
         '<span>UNABRIDGED EDITION</span>'
-        '<span>https://pratyush-bit69.github.io/mathematica/</span>'
+        '<span>https://pratyush-bit69.github.io/education-should-be-free/</span>'
         '</div>'
     )
 
